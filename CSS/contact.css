@@ -1,0 +1,85 @@
+/* ===== Contact / Booking ===== */
+.booking-section {
+  padding: 85px 0 100px;
+}
+
+.booking-subtitle {
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--text-muted);
+  max-width: 560px;
+}
+
+/* Left column: boutique & consultation details */
+.atelier-info-card {
+  background-color: var(--bg-cream);
+  border: 1px solid var(--border-sand);
+  padding: 44px 40px;
+  height: 100%;
+}
+
+.atelier-info-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.atelier-role {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  margin-bottom: 24px;
+}
+
+.atelier-info-card p {
+  font-size: 13.5px;
+  line-height: 1.85;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+.info-list {
+  list-style: none;
+  padding: 0;
+  margin: 26px 0 0;
+}
+
+.info-list li {
+  font-size: 12.5px;
+  letter-spacing: 1px;
+  color: var(--text-espresso);
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-sand);
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.info-list li span:first-child {
+  color: var(--text-muted);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding-top: 2px;
+}
+
+/* Right column: appointment form */
+.booking-card {
+  background-color: var(--bg-cream);
+  border: 1px solid var(--border-sand);
+  padding: 50px 44px;
+  height: 100%;
+}
+
+@media (max-width: 575.98px) {
+  .booking-card,
+  .atelier-info-card {
+    padding: 36px 24px;
+  }
+}
+
+.btn-booking {
+  padding: 16px 44px;
+}

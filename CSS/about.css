@@ -1,0 +1,100 @@
+/* ===== About Page: Cinematic 16:9 Atelier Film ===== */
+.about-hero {
+  padding: 80px 0 20px;
+}
+
+.cinematic-video-frame {
+  border: 1px solid var(--border-sand);
+  background-color: var(--bg-cream);
+  padding: 12px;
+}
+
+.cinematic-video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 520px;
+  overflow: hidden;
+  background-color: var(--text-espresso);
+}
+
+.cinematic-video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.cinematic-caption {
+  text-align: center;
+  padding-top: 18px;
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* ===== About: Founders Section ===== */
+.founders-section {
+  padding: 90px 0;
+}
+
+.founders-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.founders-role {
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  margin-bottom: 26px;
+}
+
+.founders-desc {
+  font-size: 14.5px;
+  line-height: 1.85;
+  color: var(--text-muted);
+  margin-bottom: 22px;
+}
+
+/* ===== About: Bespoke Couture Journey ===== */
+.process-section {
+  background-color: var(--bg-cream);
+  border-top: 1px solid var(--border-sand);
+  border-bottom: 1px solid var(--border-sand);
+  padding: 90px 0;
+}
+
+.process-step {
+  border-top: 1px solid var(--border-sand);
+  padding-top: 26px;
+  height: 100%;
+}
+
+.step-number {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.6rem;
+  font-weight: 400;
+  color: var(--accent-gold);
+  display: block;
+  margin-bottom: 14px;
+}
+
+.process-step h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.process-step p {
+  font-size: 13.5px;
+  line-height: 1.8;
+  color: var(--text-muted);
+  margin-bottom: 0;
+}

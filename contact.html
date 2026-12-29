@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Private Atelier Appointment | VastraKutir</title>
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Luxury Editorial Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Your Custom CSS -->
+  <link rel="stylesheet" href="CSS/index.css">
+  <link rel="stylesheet" href="CSS/contact.css">
+</head>
+<body>
+
+  <!-- Top Editorial Announcement Bar -->
+  <div class="announcement-bar text-center">
+    COMPLIMENTARY WORLDWIDE SHIPPING &amp; BESPOKE ATELIER CONSULTATIONS
+  </div>
+
+  <!-- Centered Logo Luxury Navbar -->
+  <nav class="navbar navbar-expand-lg luxury-navbar sticky-top">
+    <div class="container">
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <!-- Left Links -->
+        <ul class="navbar-nav nav-left">
+          <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#collections">COLLECTIONS</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">OUR STORY</a></li>
+        </ul>
+
+        <!-- Centered Brand Wordmark -->
+        <a class="navbar-brand centered-logo mx-auto" href="index.html">
+          <img src="images/VastraKutir-Logo.jpg" alt="VastraKutir" class="brand-logo-img">
+        </a>
+
+        <!-- Right Links -->
+        <ul class="navbar-nav nav-right">
+          <li class="nav-item"><a class="nav-link" href="about.html">HERITAGE</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">APPOINTMENT</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">ACCOUNT</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Booking Section -->
+  <section class="booking-section">
+    <div class="container">
+      <div class="row g-5">
+        <!-- Left: Boutique & Consultation Details -->
+        <div class="col-lg-5 reveal">
+          <div class="atelier-info-card">
+            <p class="eyebrow-text">PRIVATE ATELIER CONSULTATION</p>
+            <h3>The VastraKutir Atelier</h3>
+            <p class="atelier-role">Ahmedabad, Gujarat &mdash; Est. 8 Years</p>
+            <p>
+              Brides and clients are invited to schedule a custom-designing session with
+              founders Krishna &amp; Astha Patel at our flagship boutique atelier.
+            </p>
+            <p>
+              Every consultation is private and unhurried &mdash; a dedicated hour to discuss
+              your vision, explore handloom textiles and embroidery, and begin your bespoke
+              garment&rsquo;s journey.
+            </p>
+            <ul class="info-list">
+              <li><span>Location</span><span>Flagship Atelier, Ahmedabad</span></li>
+              <li><span>Hosts</span><span>Krishna &amp; Astha Patel</span></li>
+              <li><span>Session</span><span>Private, One-on-One</span></li>
+              <li><span>Duration</span><span>Approx. 60 Minutes</span></li>
+              <li><span>Attire</span><span>Bring Inspiration Photos</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right: Appointment Form -->
+        <div class="col-lg-7 reveal">
+          <div class="booking-card">
+            <p class="eyebrow-text">REQUEST YOUR SESSION</p>
+            <h2 class="section-title mb-4" style="font-size: 2rem;">Book an Appointment</h2>
+            <form id="bookingForm" novalidate>
+              <div class="row g-4">
+                <div class="col-md-6">
+                  <label for="fullName" class="luxury-label">Full Name</label>
+                  <input type="text" class="luxury-input" id="fullName" name="fullName" placeholder="Your full name" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="phone" class="luxury-label">Phone / WhatsApp</label>
+                  <input type="tel" class="luxury-input" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="occasion" class="luxury-label">Occasion Type</label>
+                  <select class="luxury-input luxury-select" id="occasion" name="occasion" required>
+                    <option value="" selected disabled>Select occasion</option>
+                    <option value="Bridal">Bridal</option>
+                    <option value="Festive">Festive</option>
+                    <option value="Custom Outfit">Custom Outfit</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="preferredDate" class="luxury-label">Preferred Date</label>
+                  <input type="date" class="luxury-input" id="preferredDate" name="preferredDate" required>
+                </div>
+                <div class="col-12">
+                  <label for="designNotes" class="luxury-label">Design Vision</label>
+                  <textarea class="luxury-input" id="designNotes" name="designNotes" rows="5"
+                    placeholder="Tell us about your vision &mdash; silhouette, fabric, embroidery, colour palette, or any inspiration..."></textarea>
+                </div>
+                <div class="col-12 text-center">
+                  <button type="submit" class="btn-luxury-solid btn-booking">REQUEST PRIVATE CONSULTATION</button>
+                </div>
+              </div>
+            </form>
+
+            <div id="bookingSuccess" class="booking-success" hidden>
+              <span class="success-mark">&#10003;</span>
+              <h3>Request Received</h3>
+              <p>
+                Thank you, <strong id="successName"></strong>. Krishna &amp; Astha Patel will
+                confirm your private atelier consultation for <strong id="successDate"></strong>
+                at <strong id="successOccasion"></strong> via WhatsApp shortly.
+              </p>
+              <button type="button" class="btn-luxury-outline" id="bookAnother">BOOK ANOTHER APPOINTMENT</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimalist Luxury Footer -->
+  <footer class="luxury-footer">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4">
+          <h4 class="footer-brand">VASTRAKUTIR</h4>
+          <p class="footer-text">Celebrating Indian craftsmanship through timeless couture, bespoke bridal wear, and artisanal handlooms. A custom-designing atelier in Ahmedabad, Gujarat.</p>
+        </div>
+        <div class="col-6 col-lg-2 offset-lg-2">
+          <h6 class="footer-heading">ATELIER</h6>
+          <ul class="list-unstyled footer-links">
+            <li><a href="about.html">Our Heritage</a></li>
+            <li><a href="index.html#collections">Collections</a></li>
+            <li><a href="contact.html">Book Appointment</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h6 class="footer-heading">CLIENT CARE</h6>
+          <ul class="list-unstyled footer-links">
+            <li><a href="contact.html">Bespoke Sizing Guide</a></li>
+            <li><a href="contact.html">Worldwide Shipping</a></li>
+            <li><a href="login.html">Client Account</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom text-center">
+        &copy; 2026 VastraKutir Couture. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Smooth scroll reveal animations
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+
+    // Booking form confirmation
+    const bookingForm = document.getElementById('bookingForm');
+    const bookingSuccess = document.getElementById('bookingSuccess');
+
+    bookingForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!bookingForm.checkValidity()) {
+        bookingForm.reportValidity();
+        return;
+      }
+
+      const name = document.getElementById('fullName').value.trim();
+      const occasion = document.getElementById('occasion').value;
+      const date = document.getElementById('preferredDate').value;
+
+      document.getElementById('successName').textContent = name;
+      document.getElementById('successOccasion').textContent = occasion;
+      document.getElementById('successDate').textContent =
+        new Date(date + 'T00:00:00').toLocaleDateString('en-IN', {
+          weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+        });
+
+      bookingForm.hidden = true;
+      bookingSuccess.hidden = false;
+      bookingSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+
+    document.getElementById('bookAnother').addEventListener('click', () => {
+      bookingForm.reset();
+      bookingSuccess.hidden = true;
+      bookingForm.hidden = false;
+    });
+  </script>
+</body>
+</html>

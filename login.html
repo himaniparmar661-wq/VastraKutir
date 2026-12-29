@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Sign In | VastraKutir</title>
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Luxury Editorial Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Your Custom CSS -->
+  <link rel="stylesheet" href="CSS/index.css">
+  <link rel="stylesheet" href="CSS/auth.css">
+</head>
+<body>
+
+  <!-- Top Editorial Announcement Bar -->
+  <div class="announcement-bar text-center">
+    COMPLIMENTARY WORLDWIDE SHIPPING &amp; BESPOKE ATELIER CONSULTATIONS
+  </div>
+
+  <!-- Centered Logo Luxury Navbar -->
+  <nav class="navbar navbar-expand-lg luxury-navbar sticky-top">
+    <div class="container">
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <!-- Left Links -->
+        <ul class="navbar-nav nav-left">
+          <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#collections">COLLECTIONS</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">OUR STORY</a></li>
+        </ul>
+
+        <!-- Centered Brand Wordmark -->
+        <a class="navbar-brand centered-logo mx-auto" href="index.html">
+          <img src="images/VastraKutir-Logo.jpg" alt="VastraKutir" class="brand-logo-img">
+        </a>
+
+        <!-- Right Links -->
+        <ul class="navbar-nav nav-right">
+          <li class="nav-item"><a class="nav-link" href="about.html">HERITAGE</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">APPOINTMENT</a></li>
+          <li class="nav-item"><a class="nav-link active" href="login.html">ACCOUNT</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Client Atelier Portal Sign In -->
+  <section class="auth-section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-7 col-lg-5 reveal">
+          <div class="auth-card">
+            <p class="eyebrow-text text-center">CLIENT ATELIER PORTAL</p>
+            <h1 class="auth-title text-center">Welcome Back</h1>
+            <p class="auth-subtitle text-center">
+              Sign in to track your custom orders, saved measurements, and atelier appointments.
+            </p>
+
+            <form id="loginForm" novalidate>
+              <div class="mb-3">
+                <label for="loginEmail" class="luxury-label">Email Address</label>
+                <input type="email" class="luxury-input" id="loginEmail" placeholder="you@example.com" required>
+              </div>
+              <div class="mb-4">
+                <label for="loginPassword" class="luxury-label">Password</label>
+                <input type="password" class="luxury-input" id="loginPassword" placeholder="Your password" required>
+              </div>
+              <button type="submit" class="btn-luxury-solid w-100 btn-auth">SIGN IN</button>
+            </form>
+
+            <p class="auth-switch text-center">
+              New to VastraKutir? <a href="signup.html">Create a client account</a>
+            </p>
+
+            <div id="loginSuccess" class="booking-success" hidden>
+              <span class="success-mark">&#10003;</span>
+              <h3>Welcome Back</h3>
+              <p>Your atelier portal is opening&hellip;</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimalist Luxury Footer -->
+  <footer class="luxury-footer">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4">
+          <h4 class="footer-brand">VASTRAKUTIR</h4>
+          <p class="footer-text">Celebrating Indian craftsmanship through timeless couture, bespoke bridal wear, and artisanal handlooms. A custom-designing atelier in Ahmedabad, Gujarat.</p>
+        </div>
+        <div class="col-6 col-lg-2 offset-lg-2">
+          <h6 class="footer-heading">ATELIER</h6>
+          <ul class="list-unstyled footer-links">
+            <li><a href="about.html">Our Heritage</a></li>
+            <li><a href="index.html#collections">Collections</a></li>
+            <li><a href="contact.html">Book Appointment</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h6 class="footer-heading">CLIENT CARE</h6>
+          <ul class="list-unstyled footer-links">
+            <li><a href="contact.html">Bespoke Sizing Guide</a></li>
+            <li><a href="contact.html">Worldwide Shipping</a></li>
+            <li><a href="login.html">Client Account</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom text-center">
+        &copy; 2026 VastraKutir Couture. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Smooth scroll reveal animations
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+
+    // Sign in confirmation
+    document.getElementById('loginForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!e.target.checkValidity()) {
+        e.target.reportValidity();
+        return;
+      }
+      e.target.hidden = true;
+      document.querySelector('.auth-switch').hidden = true;
+      document.getElementById('loginSuccess').hidden = false;
+    });
+  </script>
+</body>
+</html>
