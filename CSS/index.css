@@ -1,0 +1,375 @@
+:root {
+  --bg-ivory: #F7F2EA;
+  --bg-cream: #FBF8F3;
+  --text-espresso: #38302C;
+  --text-muted: #6B5F59;
+  --accent-gold: #B99A70;
+  --border-sand: #D9C8B5;
+}
+
+body {
+  background-color: var(--bg-ivory);
+  color: var(--text-espresso);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+  overflow-x: hidden;
+}
+
+/* Announcement Bar */
+.announcement-bar {
+  background-color: var(--text-espresso);
+  color: var(--bg-ivory);
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  padding: 9px 15px;
+}
+
+/* Luxury Centered Navbar */
+.luxury-navbar {
+  background-color: rgba(247, 242, 234, 0.96);
+  backdrop-filter: blur(8px);
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border-sand);
+}
+
+@media (min-width: 992px) {
+  .luxury-navbar .navbar-collapse {
+    display: grid !important;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+  }
+}
+
+.nav-left {
+  display: flex;
+  gap: 26px;
+}
+
+.nav-right {
+  display: flex;
+  justify-content: flex-end;
+  gap: 26px;
+}
+
+.brand-logo-img{
+    height: 44px;
+    width: auto;
+    object-fit:contain;
+    display:block
+}
+
+.centered-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 6px;
+  color: var(--text-espresso) !important;
+  text-decoration: none;
+  margin: 0 35px;
+}
+
+.luxury-navbar .nav-link {
+  color: var(--text-espresso);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  padding: 8px 0;
+  transition: color 0.3s ease;
+}
+
+.luxury-navbar .nav-link:hover,
+.luxury-navbar .nav-link.active {
+  color: var(--accent-gold);
+}
+
+/* Typography Helpers */
+.eyebrow-text {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 3.5px;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  margin-bottom: 14px;
+}
+
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.8rem;
+  font-weight: 500;
+  color: var(--text-espresso);
+}
+
+/* Opening Story Video Banner */
+.hero-video-banner {
+  position: relative;
+  height: 75vh;
+  max-height: 680px;
+  min-height: 460px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-bg-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-video-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(28, 23, 20, 0.32),
+    rgba(28, 23, 20, 0.55)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.video-hero-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.6rem, 5vw, 4.4rem);
+  font-weight: 400;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.video-hero-subtitle {
+  font-size: 14px;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+  max-width: 520px;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* Flagship Boutique Section */
+.hero-section {
+  padding: 85px 0 95px;
+}
+
+.hero-content h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.3rem, 3.8vw, 3.4rem);
+  font-weight: 500;
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.hero-desc {
+  font-size: 14.5px;
+  line-height: 1.85;
+  color: var(--text-muted);
+  max-width: 450px;
+  margin-bottom: 34px;
+}
+
+/* Arch Framing for Boutique Photo */
+.arch-frame {
+  padding: 12px;
+  border: 1px solid var(--border-sand);
+  border-radius: 260px 260px 0 0;
+  background-color: var(--bg-cream);
+}
+
+.arch-frame img {
+  width: 100%;
+  height: 540px;
+  object-fit: cover;
+  border-radius: 248px 248px 0 0;
+  display: block;
+}
+
+/* Editorial Buttons */
+.btn-luxury-solid,
+.btn-luxury-light,
+.btn-luxury-glass {
+  display: inline-block;
+  padding: 14px 30px;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 2.5px;
+  text-decoration: none;
+  transition: all 0.35s ease;
+}
+
+.btn-luxury-solid {
+  background-color: var(--text-espresso);
+  color: var(--bg-ivory);
+  border: 1px solid var(--text-espresso);
+}
+
+.btn-luxury-solid:hover {
+  background-color: transparent;
+  color: var(--text-espresso);
+}
+
+.btn-luxury-light {
+  border: 1px solid #FFFFFF;
+  color: #FFFFFF;
+}
+
+.btn-luxury-light:hover {
+  background-color: #FFFFFF;
+  color: var(--text-espresso);
+}
+
+.btn-luxury-glass {
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(6px);
+}
+
+.btn-luxury-glass:hover {
+  background: #FFFFFF;
+  color: var(--text-espresso);
+}
+
+/* Brand Philosophy Strip */
+.philosophy-section {
+  background-color: var(--bg-cream);
+  border-top: 1px solid var(--border-sand);
+  border-bottom: 1px solid var(--border-sand);
+  padding: 75px 0;
+}
+
+.editorial-quote {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 1.8rem;
+  line-height: 1.5;
+  color: var(--text-espresso);
+  margin: 0;
+}
+
+/* Collections Video/Photo Cards (Compact & Centered) */
+.collections-section {
+  padding: 90px 0;
+}
+
+.product-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.media-box {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--bg-cream);
+  border: 1px solid var(--border-sand);
+  aspect-ratio: 9 / 16;
+  max-height: 540px;
+  margin: 0 auto;
+}
+
+.media-box video,
+.media-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  transition: transform 0.7s ease;
+}
+
+.product-card:hover .media-box video,
+.product-card:hover .media-box img {
+  transform: scale(1.04);
+}
+
+.badge-tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background-color: rgba(247, 242, 234, 0.92);
+  color: var(--text-espresso);
+  font-size: 9px;
+  letter-spacing: 2px;
+  padding: 5px 10px;
+}
+
+.product-info {
+  padding-top: 18px;
+}
+
+.product-info h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.45rem;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.fabric-note {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.explore-link {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--accent-gold);
+  font-weight: 500;
+}
+
+/* Footer */
+.luxury-footer {
+  background-color: var(--text-espresso);
+  color: var(--bg-ivory);
+  padding: 75px 0 30px;
+}
+
+.footer-brand {
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 5px;
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+
+.footer-text {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #CFC5BC;
+}
+
+.footer-heading {
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  color: var(--accent-gold);
+  margin-bottom: 18px;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #E6DDD4;
+  text-decoration: none;
+  font-size: 12.5px;
+  transition: color 0.25s ease;
+}
+
+.footer-links a:hover {
+  color: var(--accent-gold);
+}
+
+.footer-bottom {
+  margin-top: 55px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(217, 200, 181, 0.2);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #A89C92;
+}
+
+
+
