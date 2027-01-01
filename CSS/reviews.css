@@ -1,0 +1,92 @@
+/* ===== Client Love / Reviews Page ===== */
+.reviews-hero {
+  padding: 85px 0 60px;
+}
+
+.reviews-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.6rem, 5vw, 4rem);
+  font-weight: 500;
+  margin-bottom: 18px;
+}
+
+.reviews-subtitle {
+  font-size: 14.5px;
+  line-height: 1.85;
+  color: var(--text-muted);
+  max-width: 620px;
+}
+
+/* Featured bridal diary */
+.featured-story {
+  padding-bottom: 40px;
+}
+
+.story-tag {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  margin-bottom: 14px;
+}
+
+/* Testimonial grid */
+.testimonials-grid {
+  background-color: var(--bg-cream);
+  border-top: 1px solid var(--border-sand);
+  border-bottom: 1px solid var(--border-sand);
+  padding: 90px 0;
+}
+
+.review-card {
+  background-color: var(--bg-ivory);
+  border: 1px solid var(--border-sand);
+  padding: 38px 34px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.stars {
+  color: var(--accent-gold);
+  font-size: 15px;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+.review-card blockquote {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 1.2rem;
+  line-height: 1.65;
+  color: var(--text-espresso);
+  margin-bottom: 22px;
+  flex-grow: 1;
+}
+
+.review-author {
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--text-espresso);
+  margin-bottom: 8px;
+}
+
+.review-tag {
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  margin-bottom: 0;
+}
+
+@media (max-width: 575.98px) {
+  .review-card {
+    padding: 30px 24px;
+  }
+}
+
+/* CTA */
+.reviews-cta {
+  padding: 90px 0 110px;
+}

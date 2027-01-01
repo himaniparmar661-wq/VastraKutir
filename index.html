@@ -30,22 +30,24 @@
         <span class="navbar-toggler-icon"></span>
       </button>
 
+      <!-- Centered Brand Logo (always visible) -->
+      <a class="navbar-brand centered-logo" href="index.html">
+        <img src="images/VastraKutir-Logo.jpg" alt="VastraKutir" class="brand-logo-img">
+      </a>
+
       <div class="collapse navbar-collapse" id="mainNav">
         <!-- Left Links -->
         <ul class="navbar-nav nav-left">
           <li class="nav-item"><a class="nav-link active" href="index.html">HOME</a></li>
-          <li class="nav-item"><a class="nav-link" href="#collections">COLLECTIONS</a></li>
-          <li class="nav-item"><a class="nav-link" href="#atelier-film">OUR STORY</a></li>
+          <li class="nav-item"><a class="nav-link" href="bridal.html">BRIDAL COUTURE</a></li>
+          <li class="nav-item"><a class="nav-link" href="festive.html">FESTIVE &amp; EVENTS</a></li>
+          <li class="nav-item"><a class="nav-link" href="pret.html">PRET &amp; COMFORT</a></li>
         </ul>
-
-        <!-- Centered Brand Wordmark -->
-        <a class="navbar-brand centered-logo mx-auto" href="index.html">
-          <img src="images/VastraKutir-Logo.jpg" alt="VastraKutir" class="brand-logo-img">
-        </a>
 
         <!-- Right Links -->
         <ul class="navbar-nav nav-right">
-          <li class="nav-item"><a class="nav-link" href="about.html">HERITAGE</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">OUR STORY</a></li>
+          <li class="nav-item"><a class="nav-link" href="reviews.html">CLIENT LOVE</a></li>
           <li class="nav-item"><a class="nav-link" href="contact.html">APPOINTMENT</a></li>
           <li class="nav-item"><a class="nav-link" href="login.html">ACCOUNT</a></li>
         </ul>
@@ -53,8 +55,8 @@
     </div>
   </nav>
 
-  <!-- 1. Full-Bleed "Our Story" Video (Right Below Navbar) -->
-  <section id="atelier-film" class="hero-video-banner reveal">
+  <!-- Opening Atelier Video -->
+  <section class="hero-video-banner reveal">
     <video src="videos/intro.mp4" autoplay loop muted playsinline class="hero-bg-video"></video>
     <div class="hero-video-overlay">
       <div class="container text-center text-white">
@@ -64,106 +66,154 @@
           Heirloom Indian couture handcrafted with pure silks, zardozi, and timeless grace.
         </p>
         <div class="d-flex justify-content-center gap-3 flex-wrap mt-4">
-          <a href="#collections" class="btn-luxury-light">EXPLORE COLLECTIONS</a>
+          <a href="bridal.html" class="btn-luxury-light">EXPLORE THE COLLECTIONS</a>
           <a href="about.html" class="btn-luxury-glass">DISCOVER OUR STORY</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 2. Boutique Archway Editorial Section -->
-  <section class="hero-section">
+  <!-- Category Portal Cards -->
+  <section class="collections-section">
     <div class="container">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-6 hero-content reveal">
-          <p class="eyebrow-text">THE FLAGSHIP ATELIER</p>
-          <h2>Step Into the World of VastraKutir</h2>
-          <p class="hero-desc">
-            Experience bespoke bridal consultations, handloom textiles, and custom-tailored silhouettes in an intimate setting.
-          </p>
-          <a href="contact.html" class="btn-luxury-solid">BOOK PRIVATE VIEWING</a>
+      <div class="text-center mb-5 reveal">
+        <p class="eyebrow-text">THE VASTRAKUTIR WORLDS</p>
+        <h2 class="section-title">Explore Our Ateliers</h2>
+      </div>
+
+      <div class="row g-4">
+        <!-- Bridal Couture -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <a href="bridal.html" class="product-card">
+            <div class="media-box">
+              <video src="videos/redAnarkali.mp4" autoplay loop muted playsinline></video>
+              <span class="badge-tag">BRIDAL COUTURE</span>
+            </div>
+            <div class="product-info">
+              <h3>Bespoke Bridal Lehengas</h3>
+              <p class="fabric-note">Heavy zardozi, raw silk &amp; heirloom embroidery</p>
+              <span class="explore-link">ENTER THE ATELIER &rarr;</span>
+            </div>
+          </a>
         </div>
-        <div class="col-lg-6 reveal">
-          <div class="arch-frame">
-            <img src="images/location.avif" alt="Vastra Kutir Flagship Boutique">
+
+        <!-- Festive & Events -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <a href="festive.html" class="product-card">
+            <div class="media-box">
+              <video src="videos/greendress.mp4" autoplay loop muted playsinline></video>
+              <span class="badge-tag">FESTIVE &amp; EVENTS</span>
+            </div>
+            <div class="product-info">
+              <h3>Sangeet, Mehendi &amp; Celebrations</h3>
+              <p class="fabric-note">Banarasi, gota patti &amp; raw silk silhouettes</p>
+              <span class="explore-link">ENTER THE ATELIER &rarr;</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Pret & Comfort -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <a href="pret.html" class="product-card">
+            <div class="media-box">
+              <video src="videos/dress2(v).mp4" autoplay loop muted playsinline></video>
+              <span class="badge-tag">PRET &amp; COMFORT</span>
+            </div>
+            <div class="product-info">
+              <h3>Handloom Drapes &amp; Everyday Luxury</h3>
+              <p class="fabric-note">Lightweight, breathable &amp; custom-sized</p>
+              <span class="explore-link">ENTER THE ATELIER &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- From the Atelier Strip -->
+  <section class="atelier-strip">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <p class="eyebrow-text">FROM THE ATELIER</p>
+        <h2 class="section-title">Recent Commissions</h2>
+      </div>
+      <div class="row g-3">
+        <div class="col-lg-3 col-md-6 reveal">
+          <div class="atelier-frame">
+            <img src="images/ig/look-08.jpg" alt="VastraKutir commission">
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 reveal">
+          <div class="atelier-frame">
+            <img src="images/ig/look-09.jpg" alt="VastraKutir commission">
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 reveal">
+          <div class="atelier-frame">
+            <img src="images/ig/look-10.jpg" alt="VastraKutir commission">
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 reveal">
+          <div class="atelier-frame">
+            <img src="images/ig/look-11.jpg" alt="VastraKutir commission">
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 3. Brand Philosophy Quote -->
-  <section class="philosophy-section text-center">
+  <!-- Founders Teaser -->
+  <section class="philosophy-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7 reveal">
+          <p class="eyebrow-text">THE FOUNDERS</p>
+          <h2 class="section-title" style="font-size: 2.4rem;">Krishna &amp; Astha Patel</h2>
+          <p class="hero-desc" style="margin-bottom: 28px;">
+            Two best friends and creative partners who started VastraKutir eight years ago
+            in Ahmedabad &mdash; a bespoke custom-designing atelier where every garment
+            begins as a conversation and ends as an heirloom.
+          </p>
+          <a href="about.html" class="btn-luxury-outline">READ OUR STORY</a>
+        </div>
+        <div class="col-lg-5 reveal">
+          <div class="arch-frame">
+            <img src="images/location.avif" alt="The VastraKutir Atelier, Ahmedabad">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Client Review Teaser -->
+  <section class="testimonial-teaser">
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-lg-8 reveal">
-          <p class="eyebrow-text">OUR HERITAGE</p>
-          <blockquote class="editorial-quote">
-            &ldquo;True luxury whispers&mdash;in the rustle of pure silk, the patience of hand-embroidery, and garments meant to be passed down generations.&rdquo;
-          </blockquote>
+          <div class="testimonial-card">
+            <div class="row g-4 align-items-center">
+              <div class="col-md-4 text-center">
+                <img src="images/review1.jpg" alt="VastraKutir client" class="testimonial-photo">
+              </div>
+              <div class="col-md-8">
+                <blockquote class="testimonial-quote">
+                  &ldquo;Krishna and Astha understood my vision from the very first consultation.
+                  The garment they created for my wedding was the most beautiful I have ever worn
+                  &mdash; truly fit for a queen.&rdquo;
+                </blockquote>
+                <p class="testimonial-author">&mdash; A VastraKutir Bride</p>
+              </div>
+            </div>
+          </div>
+          <div class="text-center mt-4">
+            <a href="reviews.html" class="btn-luxury-outline">READ CLIENT LOVE</a>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 4. Curated Collections 3-Column Grid (Compact Videos) -->
-  <section id="collections" class="collections-section">
-    <div class="container">
-      <div class="text-center mb-5 reveal">
-        <p class="eyebrow-text">CURATED EDIT</p>
-        <h2 class="section-title">The Festive &amp; Bridal Couture</h2>
-      </div>
-
-      <div class="row g-4">
-        <!-- Card 1 -->
-        <div class="col-lg-4 col-md-6 reveal">
-          <a href="dress1.html" class="product-card">
-            <div class="media-box">
-              <video src="videos/redAnarkali.mp4" autoplay loop muted playsinline></video>
-              <span class="badge-tag">SIGNATURE</span>
-            </div>
-            <div class="product-info">
-              <h3>Crimson Zardozi Anarkali</h3>
-              <p class="fabric-note">Pure Raw Silk &amp; Hand Embroidery</p>
-              <span class="explore-link">VIEW ENSEMBLE &rarr;</span>
-            </div>
-          </a>
-        </div>
-
-        <!-- Card 2 -->
-        <div class="col-lg-4 col-md-6 reveal">
-          <a href="dress1.html" class="product-card">
-            <div class="media-box">
-              <video src="videos/greendress.mp4" autoplay loop muted playsinline></video>
-              <span class="badge-tag">LIMITED EDITION</span>
-            </div>
-            <div class="product-info">
-              <h3>Emerald Heritage Lehenga</h3>
-              <p class="fabric-note">Handwoven Banarasi &amp; Gota Patti</p>
-              <span class="explore-link">VIEW ENSEMBLE &rarr;</span>
-            </div>
-          </a>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="col-lg-4 col-md-6 reveal">
-          <a href="dress1.html" class="product-card">
-            <div class="media-box">
-              <video src="videos/dress2(v).mp4" autoplay loop muted playsinline></video>
-              <span class="badge-tag">NEW ARRIVAL</span>
-            </div>
-            <div class="product-info">
-              <h3>Ivory Chanderi Drape Set</h3>
-              <p class="fabric-note">Artisanal Resham Threadwork</p>
-              <span class="explore-link">VIEW ENSEMBLE &rarr;</span>
-            </div>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. Minimalist Luxury Footer -->
+  <!-- Minimalist Luxury Footer -->
   <footer class="luxury-footer">
     <div class="container">
       <div class="row gy-4">
@@ -175,13 +225,16 @@
           <h6 class="footer-heading">ATELIER</h6>
           <ul class="list-unstyled footer-links">
             <li><a href="about.html">Our Heritage</a></li>
-            <li><a href="#collections">Collections</a></li>
+            <li><a href="bridal.html">Bridal Couture</a></li>
+            <li><a href="festive.html">Festive &amp; Events</a></li>
+            <li><a href="pret.html">Pret &amp; Comfort</a></li>
             <li><a href="contact.html">Book Appointment</a></li>
           </ul>
         </div>
         <div class="col-6 col-lg-4">
           <h6 class="footer-heading">CLIENT CARE</h6>
           <ul class="list-unstyled footer-links">
+            <li><a href="reviews.html">Client Love</a></li>
             <li><a href="contact.html">Bespoke Sizing Guide</a></li>
             <li><a href="contact.html">Worldwide Shipping</a></li>
             <li><a href="login.html">Client Account</a></li>
@@ -190,6 +243,9 @@
       </div>
       <div class="footer-bottom text-center">
         &copy; 2026 VastraKutir Couture. All Rights Reserved.
+        <a href="https://www.instagram.com/vastrakutir/" target="_blank" rel="noopener" class="footer-social" aria-label="VastraKutir on Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>
+        </a>
       </div>
     </div>
   </footer>
