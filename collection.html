@@ -67,6 +67,7 @@
         Enquire to purchase &mdash; Krishna &amp; Astha Patel will confirm
         pricing, fabrics, and your bespoke timeline personally.
       </p>
+      <button type="button" class="btn-luxury-outline" id="openBagBtn">YOUR BAG (<span id="bagCountHero">0</span>)</button>
     </div>
   </section>
 
@@ -88,7 +89,7 @@
               <p class="price-tag">&#8377; 17,000 <span class="price-note">excl. dupatta</span></p>
               <div class="shop-actions">
                 <a href="anarkali.html" class="btn-luxury-outline btn-shop-sm">VIEW DETAILS</a>
-                <a href="contact.html" class="btn-luxury-solid btn-shop-sm">ENQUIRE</a>
+                <button type="button" class="btn-luxury-solid btn-shop-sm btn-add-bag">ADD TO BAG</button>
               </div>
             </div>
           </div>
@@ -107,7 +108,7 @@
               <p class="price-tag">&#8377; 1,00,000</p>
               <div class="shop-actions">
                 <a href="contact.html" class="btn-luxury-outline btn-shop-sm">VIEW DETAILS</a>
-                <a href="contact.html" class="btn-luxury-solid btn-shop-sm">ENQUIRE</a>
+                <button type="button" class="btn-luxury-solid btn-shop-sm btn-add-bag">ADD TO BAG</button>
               </div>
             </div>
           </div>
@@ -126,7 +127,7 @@
               <p class="price-tag">&#8377; 28,800</p>
               <div class="shop-actions">
                 <a href="contact.html" class="btn-luxury-outline btn-shop-sm">VIEW DETAILS</a>
-                <a href="contact.html" class="btn-luxury-solid btn-shop-sm">ENQUIRE</a>
+                <button type="button" class="btn-luxury-solid btn-shop-sm btn-add-bag">ADD TO BAG</button>
               </div>
             </div>
           </div>
@@ -145,7 +146,7 @@
               <p class="price-tag">&#8377; 30,000</p>
               <div class="shop-actions">
                 <a href="contact.html" class="btn-luxury-outline btn-shop-sm">VIEW DETAILS</a>
-                <a href="contact.html" class="btn-luxury-solid btn-shop-sm">ENQUIRE</a>
+                <button type="button" class="btn-luxury-solid btn-shop-sm btn-add-bag">ADD TO BAG</button>
               </div>
             </div>
           </div>
@@ -164,7 +165,7 @@
               <p class="price-tag">&#8377; 68,000</p>
               <div class="shop-actions">
                 <a href="contact.html" class="btn-luxury-outline btn-shop-sm">VIEW DETAILS</a>
-                <a href="contact.html" class="btn-luxury-solid btn-shop-sm">ENQUIRE</a>
+                <button type="button" class="btn-luxury-solid btn-shop-sm btn-add-bag">ADD TO BAG</button>
               </div>
             </div>
           </div>
@@ -183,7 +184,7 @@
               <p class="price-tag">&#8377; 32,000</p>
               <div class="shop-actions">
                 <a href="contact.html" class="btn-luxury-outline btn-shop-sm">VIEW DETAILS</a>
-                <a href="contact.html" class="btn-luxury-solid btn-shop-sm">ENQUIRE</a>
+                <button type="button" class="btn-luxury-solid btn-shop-sm btn-add-bag">ADD TO BAG</button>
               </div>
             </div>
           </div>
@@ -202,7 +203,7 @@
               <p class="price-tag">&#8377; 18,000</p>
               <div class="shop-actions">
                 <a href="contact.html" class="btn-luxury-outline btn-shop-sm">VIEW DETAILS</a>
-                <a href="contact.html" class="btn-luxury-solid btn-shop-sm">ENQUIRE</a>
+                <button type="button" class="btn-luxury-solid btn-shop-sm btn-add-bag">ADD TO BAG</button>
               </div>
             </div>
           </div>
@@ -221,7 +222,7 @@
               <p class="price-tag">&#8377; 1,00,000</p>
               <div class="shop-actions">
                 <a href="contact.html" class="btn-luxury-outline btn-shop-sm">VIEW DETAILS</a>
-                <a href="contact.html" class="btn-luxury-solid btn-shop-sm">ENQUIRE</a>
+                <button type="button" class="btn-luxury-solid btn-shop-sm btn-add-bag">ADD TO BAG</button>
               </div>
             </div>
           </div>
@@ -240,7 +241,7 @@
               <p class="price-tag">&#8377; 85,000</p>
               <div class="shop-actions">
                 <a href="contact.html" class="btn-luxury-outline btn-shop-sm">VIEW DETAILS</a>
-                <a href="contact.html" class="btn-luxury-solid btn-shop-sm">ENQUIRE</a>
+                <button type="button" class="btn-luxury-solid btn-shop-sm btn-add-bag">ADD TO BAG</button>
               </div>
             </div>
           </div>
@@ -259,7 +260,7 @@
               <p class="price-tag">&#8377; 2,50,000</p>
               <div class="shop-actions">
                 <a href="contact.html" class="btn-luxury-outline btn-shop-sm">VIEW DETAILS</a>
-                <a href="contact.html" class="btn-luxury-solid btn-shop-sm">ENQUIRE</a>
+                <button type="button" class="btn-luxury-solid btn-shop-sm btn-add-bag">ADD TO BAG</button>
               </div>
             </div>
           </div>
@@ -286,6 +287,24 @@
       </div>
     </div>
   </section>
+
+  <!-- Bag Drawer -->
+  <div class="bag-overlay" id="bagOverlay"></div>
+  <aside class="bag-drawer" id="bagDrawer" aria-label="Shopping bag">
+    <div class="bag-header">
+      <h3>Your Bag</h3>
+      <button type="button" class="bag-close" id="closeBag" aria-label="Close bag">&times;</button>
+    </div>
+    <div class="bag-items" id="bagItems"></div>
+    <div class="bag-footer">
+      <div class="bag-total-row">
+        <span class="bag-total-label">Estimated Total</span>
+        <span class="bag-total-value" id="bagTotal">&#8377; 0</span>
+      </div>
+      <p class="bag-note">Final pricing confirmed personally by Krishna &amp; Astha Patel.</p>
+      <a href="contact.html" class="btn-luxury-solid w-100" id="checkoutBtn">CHECKOUT / ENQUIRE</a>
+    </div>
+  </aside>
 
   <!-- Minimalist Luxury Footer -->
   <footer class="luxury-footer">
@@ -339,6 +358,108 @@
     }, { threshold: 0.15 });
 
     document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+
+    // ===== Shopping Bag =====
+    const BAG_KEY = 'vastrakutir-bag';
+    const bagDrawer = document.getElementById('bagDrawer');
+    const bagOverlay = document.getElementById('bagOverlay');
+    const bagItemsEl = document.getElementById('bagItems');
+    const bagTotalEl = document.getElementById('bagTotal');
+    const bagCountHero = document.getElementById('bagCountHero');
+    const checkoutBtn = document.getElementById('checkoutBtn');
+
+    let bag = [];
+    try { bag = JSON.parse(localStorage.getItem(BAG_KEY)) || []; } catch (e) { bag = []; }
+
+    const formatINR = (n) => '\u20B9 ' + n.toLocaleString('en-IN');
+
+    function saveBag() {
+      localStorage.setItem(BAG_KEY, JSON.stringify(bag));
+      renderBag();
+    }
+
+    function renderBag() {
+      const count = bag.reduce((s, i) => s + i.qty, 0);
+      bagCountHero.textContent = count;
+
+      if (bag.length === 0) {
+        bagItemsEl.innerHTML =
+          '<p class="bag-empty">Your bag is empty. Add a piece you love below.</p>';
+      } else {
+        bagItemsEl.innerHTML = bag.map((item, idx) => `
+          <div class="bag-item">
+            <img src="${item.img}" alt="${item.name}">
+            <div class="bag-item-info">
+              <h4>${item.name}</h4>
+              <p>${formatINR(item.price)}${item.note ? ' &middot; ' + item.note : ''}</p>
+              <div class="bag-qty">
+                <button type="button" data-action="dec" data-idx="${idx}" aria-label="Decrease">&minus;</button>
+                <span>${item.qty}</span>
+                <button type="button" data-action="inc" data-idx="${idx}" aria-label="Increase">+</button>
+                <button type="button" class="bag-remove" data-action="remove" data-idx="${idx}">Remove</button>
+              </div>
+            </div>
+            <span class="bag-item-price">${formatINR(item.price * item.qty)}</span>
+          </div>`).join('');
+      }
+
+      const total = bag.reduce((s, i) => s + i.price * i.qty, 0);
+      bagTotalEl.textContent = formatINR(total);
+
+      const summary = bag.map(i => `${i.qty}x ${i.name}`).join(', ');
+      checkoutBtn.href = 'contact.html' + (summary ? '?items=' + encodeURIComponent(summary) : '');
+    }
+
+    function openBag() {
+      bagDrawer.classList.add('open');
+      bagOverlay.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeBag() {
+      bagDrawer.classList.remove('open');
+      bagOverlay.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('.btn-add-bag').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const card = btn.closest('.shop-card');
+        const name = card.querySelector('h3').textContent.trim();
+        const priceText = card.querySelector('.price-tag').textContent;
+        const price = parseInt(priceText.replace(/[^\d]/g, ''), 10);
+        const noteMatch = priceText.match(/excl\.\s*[^\d]+/i);
+        const item = {
+          name,
+          price,
+          img: card.querySelector('.shop-media img').getAttribute('src'),
+          note: noteMatch ? noteMatch[0].trim() : ''
+        };
+        const existing = bag.find(i => i.name === name);
+        if (existing) existing.qty += 1;
+        else bag.push({ ...item, qty: 1 });
+        saveBag();
+        openBag();
+      });
+    });
+
+    bagItemsEl.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-action]');
+      if (!btn) return;
+      const idx = parseInt(btn.dataset.idx, 10);
+      const action = btn.dataset.action;
+      if (action === 'inc') bag[idx].qty += 1;
+      if (action === 'dec') bag[idx].qty = Math.max(0, bag[idx].qty - 1);
+      if (action === 'remove' || bag[idx].qty === 0) bag.splice(idx, 1);
+      saveBag();
+    });
+
+    document.getElementById('openBagBtn').addEventListener('click', openBag);
+    document.getElementById('closeBag').addEventListener('click', closeBag);
+    bagOverlay.addEventListener('click', closeBag);
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeBag(); });
+
+    renderBag();
   </script>
 </body>
 </html>

@@ -193,6 +193,13 @@
 
     document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
 
+    // Prefill design notes if arriving from the shopping bag
+    const bagItemsParam = new URLSearchParams(window.location.search).get('items');
+    if (bagItemsParam) {
+      document.getElementById('designNotes').value =
+        'Items of interest: ' + decodeURIComponent(bagItemsParam);
+    }
+
     // Booking form confirmation
     const bookingForm = document.getElementById('bookingForm');
     const bookingSuccess = document.getElementById('bookingSuccess');
