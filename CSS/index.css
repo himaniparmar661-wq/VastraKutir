@@ -37,18 +37,20 @@ body {
   position: relative;
 }
 
+/* Absolutely center the logo in the navbar header row so it stays put
+   whether the mobile menu is open or closed */
 .centered-logo {
-  margin: 0 auto;
+  position: absolute;
+  left: 50%;
+  top: 24px;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  z-index: 2;
 }
 
 @media (min-width: 992px) {
   .centered-logo {
-    position: absolute;
-    left: 50%;
     top: 50%;
-    transform: translate(-50%, -50%);
-    margin: 0;
-    z-index: 2;
   }
 
   .luxury-navbar .navbar-collapse {
