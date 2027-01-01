@@ -70,6 +70,23 @@ body {
   }
 }
 
+/* Compact navbar for smaller desktop widths */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .nav-left,
+  .nav-right {
+    gap: 12px;
+  }
+
+  .luxury-navbar .nav-link {
+    font-size: 9px;
+    letter-spacing: 1.2px;
+  }
+
+  .brand-logo-img {
+    height: 40px;
+  }
+}
+
 .nav-left {
   display: flex;
   gap: 18px;
@@ -507,6 +524,25 @@ body {
   height: 8px;
   border: 1px solid var(--accent-gold);
   border-radius: 50%;
+}
+
+/* ===== Shared Price Tag ===== */
+.price-tag {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-espresso);
+  margin-bottom: 16px;
+  letter-spacing: 0.5px;
+}
+
+.price-note {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text-muted);
 }
 
 /* ===== From the Atelier Strip ===== */
